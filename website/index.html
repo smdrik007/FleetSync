@@ -1,155 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FleetSync | Sign in</title>
-  <meta name="description" content="Sign in to FleetSync, the vehicle, people and asset tracking platform for institutions." />
-  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <title>Artemis | Sign in</title>
+  <meta name="description"
+    content="Sign in to Artemis, the vehicle, people and asset tracking platform for institutions." />
+  <link rel="icon" href="favicon.png" type="image/png" />
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="auth.css" />
 </head>
+
 <body>
-<button class="theme-fab" id="theme-fab" type="button" aria-label="Toggle theme"></button>
+  <button class="theme-fab" id="theme-fab" type="button" aria-label="Toggle theme"></button>
 
-<main class="login-shell" role="main">
+  <main class="login-shell" role="main">
 
-  <!-- ─── Brand panel ─── -->
-  <div class="brand-panel">
-    <div class="brand-row"><div class="brand-mark" aria-hidden="true">FS</div><div class="brand-logo">Fleet<span>Sync</span></div></div>
-    <h2 class="brand-tagline">Every vehicle, driver and route, <em>live in one place.</em></h2>
-    <p class="brand-sub">A multi-tenant platform for any organisation: track your fleet in real time, assign drivers instantly, and give passengers live vehicle locations.</p>
-    <ul class="brand-features">
-      <li><span class="feat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div><strong>Live tracking</strong>GPS positions update on the map in under a second.</div></li>
-      <li><span class="feat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span><div><strong>Isolated by institution</strong>Every record is scoped to your organisation.</div></li>
-      <li><span class="feat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></svg></span><div><strong>Routes, trips and history</strong>Replay any trip, manage stops, maintenance and fuel.</div></li>
-    </ul>
-  </div>
-
-  <!-- ─── Login card ─── -->
-  <div class="login-card">
-    <a class="back" href="/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>Back to home</a>
-    <h1 class="login-title">Welcome back</h1>
-    <p class="login-sub">Choose your institution, then sign in.</p>
-
-    <div id="login-error" class="alert alert-danger" style="display:none;" role="alert">
-      <span class="alert-icon" aria-hidden="true">!</span>
-      <span id="login-error-msg">Invalid credentials.</span>
+    <!-- ─── Brand panel ─── -->
+    <div class="brand-panel">
+      <div class="brand-row">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-logo">Artemis</div>
+      </div>
+      <h2 class="brand-tagline">Every vehicle, driver and route, <em>live in one place.</em></h2>
+      <p class="brand-sub">A multi-tenant platform for any organisation: track your fleet in real time, assign drivers
+        instantly, and give passengers live vehicle locations.</p>
+      <ul class="brand-features">
+        <li><span class="feat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg></span>
+          <div><strong>Live tracking</strong>GPS positions update on the map in under a second.</div>
+        </li>
+        <li><span class="feat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+            </svg></span>
+          <div><strong>Isolated by institution</strong>Every record is scoped to your organisation.</div>
+        </li>
+        <li><span class="feat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="6" cy="19" r="3" />
+              <path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15" />
+              <circle cx="18" cy="5" r="3" />
+            </svg></span>
+          <div><strong>Routes, trips and history</strong>Replay any trip, manage stops, maintenance and fuel.</div>
+        </li>
+      </ul>
     </div>
 
-    <form id="login-form" novalidate>
+    <!-- ─── Login card ─── -->
+    <div class="login-card">
+      <a class="back" href="/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>Back to home</a>
+      <h1 class="login-title">Welcome back</h1>
+      <p class="login-sub">Choose your institution, then sign in.</p>
 
-      <!-- Institution selector - FR-AUTH-01 -->
-      <div class="form-group">
-        <label class="form-label" for="institution">Institution</label>
-        <select class="form-select" id="institution" name="institution" required>
-          <option value="">Loading institutions…</option>
-        </select>
-        <div class="form-hint">Choose your institution from the list.</div>
+      <div id="login-error" class="alert alert-danger" style="display:none;" role="alert">
+        <span class="alert-icon" aria-hidden="true">!</span>
+        <span id="login-error-msg">Invalid credentials.</span>
       </div>
 
-      <!-- Email or Phone - FR-AUTH-02 -->
-      <div class="form-group">
-        <label class="form-label" for="email">Email or Phone Number</label>
-        <input
-          class="form-input" type="text" id="email" name="email"
-          placeholder="you@example.com or +880..." autocomplete="username" required
-        />
-      </div>
+      <form id="login-form" novalidate>
 
-      <!-- Password - FR-AUTH-02 -->
-      <div class="form-group">
-        <label class="form-label" for="password">Password</label>
-        <div class="pw-wrap"><input class="form-input" type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" required /><button class="pw-toggle" id="pw-toggle" type="button" aria-label="Show password">Show</button></div>
-      </div>
+        <!-- Institution selector - FR-AUTH-01 -->
+        <div class="form-group">
+          <label class="form-label" for="institution">Institution</label>
+          <select class="form-select" id="institution" name="institution" required>
+            <option value="">Loading institutions…</option>
+          </select>
+          <div class="form-hint">Choose your institution from the list.</div>
+        </div>
 
-      <button class="btn btn-primary btn-xl" type="submit" id="login-btn">
-        <span id="login-btn-text">Sign In →</span>
-        <span id="login-spinner" class="spinner" style="display:none;"></span>
-      </button>
+        <!-- Email or Phone - FR-AUTH-02 -->
+        <div class="form-group">
+          <label class="form-label" for="email">Email or Phone Number</label>
+          <input class="form-input" type="text" id="email" name="email" placeholder="you@example.com or +880..."
+            autocomplete="username" required />
+        </div>
 
-    </form>
-    <p class="login-alt">New to FleetSync? <a href="signup.html">Create an account</a></p>
-  </div>
+        <!-- Password - FR-AUTH-02 -->
+        <div class="form-group">
+          <label class="form-label" for="password">Password</label>
+          <div class="pw-wrap"><input class="form-input" type="password" id="password" name="password"
+              placeholder="••••••••" autocomplete="current-password" required /><button class="pw-toggle" id="pw-toggle"
+              type="button" aria-label="Show password">Show</button></div>
+        </div>
 
-</main>
+        <button class="btn btn-primary btn-xl" type="submit" id="login-btn">
+          <span id="login-btn-text">Sign In →</span>
+          <span id="login-spinner" class="spinner" style="display:none;"></span>
+        </button>
 
-<script src="app.js"></script>
-<script>
-(async function init() {
-  // theme toggle + show/hide password
-  const SUN = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
-  const MOON = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
-  const fab = document.getElementById('theme-fab');
-  const paint = () => { fab.innerHTML = Theme.current() === 'light' ? MOON : SUN; fab.setAttribute('aria-label', Theme.current() === 'light' ? 'Switch to dark theme' : 'Switch to light theme'); };
-  fab.addEventListener('click', () => { Theme.toggle(); paint(); }); paint();
-  const pw = document.getElementById('password'); const pwBtn = document.getElementById('pw-toggle');
-  pwBtn.addEventListener('click', () => { const show = pw.type === 'password'; pw.type = show ? 'text' : 'password'; pwBtn.textContent = show ? 'Hide' : 'Show'; pwBtn.setAttribute('aria-label', show ? 'Hide password' : 'Show password'); });
+      </form>
+      <p class="login-alt">New to Artemis? <a href="signup.html">Create an account</a></p>
+    </div>
 
-  // Redirect if already logged in
-  if (Auth.isLoggedIn()) {
-    const role = Auth.role();
-    const map = { AUTHORITY: 'authority/index.html', DRIVER: 'driver/index.html', PASSENGER: 'passenger/index.html', GUARDIAN: 'guardian/index.html' };
-    window.location.href = map[role] || 'index.html';
-    return;
-  }
+  </main>
 
-  // Load institutions - FR-AUTH-01
-  try {
-    const institutions = await Api.get('/institutions');
-    const sel = document.getElementById('institution');
-    sel.innerHTML = '<option value="">Select your institution</option>';
-    institutions.forEach((inst) => {
-      const opt = document.createElement('option');
-      opt.value       = inst.id;
-      opt.textContent = inst.name;
-      sel.appendChild(opt);
-    });
-    let last = null; try { last = localStorage.getItem('fs_last_inst'); } catch { /* storage blocked */ }
-    if (last && institutions.some((i) => String(i.id) === last)) sel.value = last;
-  } catch (e) {
-    console.error('Failed to load institutions:', e);
-    document.getElementById('institution').innerHTML = '<option value="">Failed to load institutions</option>';
-  }
+  <script src="app.js"></script>
+  <script>
+    (async function init() {
+      // theme toggle + show/hide password
+      const SUN = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>';
+      const MOON = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>';
+      const fab = document.getElementById('theme-fab');
+      const paint = () => { fab.innerHTML = Theme.current() === 'light' ? MOON : SUN; fab.setAttribute('aria-label', Theme.current() === 'light' ? 'Switch to dark theme' : 'Switch to light theme'); };
+      fab.addEventListener('click', () => { Theme.toggle(); paint(); }); paint();
+      const pw = document.getElementById('password'); const pwBtn = document.getElementById('pw-toggle');
+      pwBtn.addEventListener('click', () => { const show = pw.type === 'password'; pw.type = show ? 'text' : 'password'; pwBtn.textContent = show ? 'Hide' : 'Show'; pwBtn.setAttribute('aria-label', show ? 'Hide password' : 'Show password'); });
 
-  // Login form submit - FR-AUTH-02, FR-AUTH-03
-  document.getElementById('login-form').addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const institutionId = document.getElementById('institution').value;
-    const email         = document.getElementById('email').value.trim();
-    const password      = document.getElementById('password').value;
-    const errEl         = document.getElementById('login-error');
-    const errMsgEl      = document.getElementById('login-error-msg');
-    const btn           = document.getElementById('login-btn');
-    const btnText       = document.getElementById('login-btn-text');
-    const spinner       = document.getElementById('login-spinner');
+      // Redirect if already logged in
+      if (Auth.isLoggedIn()) {
+        const role = Auth.role();
+        const map = { AUTHORITY: 'authority/index.html', DRIVER: 'driver/index.html', PASSENGER: 'passenger/index.html', GUARDIAN: 'guardian/index.html' };
+        window.location.href = map[role] || 'index.html';
+        return;
+      }
 
-    // Client validation
-    errEl.style.display = 'none';
-    if (!institutionId) { errMsgEl.textContent = 'Please select an institution.'; errEl.style.display = 'flex'; return; }
-    if (!email)         { errMsgEl.textContent = 'Please enter your email or phone number.';       errEl.style.display = 'flex'; return; }
-    if (!password)      { errMsgEl.textContent = 'Please enter your password.';    errEl.style.display = 'flex'; return; }
+      // Load institutions - FR-AUTH-01
+      try {
+        const institutions = await Api.get('/institutions');
+        const sel = document.getElementById('institution');
+        sel.innerHTML = '<option value="">Select your institution</option>';
+        institutions.forEach((inst) => {
+          const opt = document.createElement('option');
+          opt.value = inst.id;
+          opt.textContent = inst.name;
+          sel.appendChild(opt);
+        });
+        let last = null; try { last = localStorage.getItem('fs_last_inst'); } catch { /* storage blocked */ }
+        if (last && institutions.some((i) => String(i.id) === last)) sel.value = last;
+      } catch (e) {
+        console.error('Failed to load institutions:', e);
+        document.getElementById('institution').innerHTML = '<option value="">Failed to load institutions</option>';
+      }
 
-    // Show spinner
-    btn.disabled = true; btnText.style.display = 'none'; spinner.style.display = 'block';
+      // Login form submit - FR-AUTH-02, FR-AUTH-03
+      document.getElementById('login-form').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const institutionId = document.getElementById('institution').value;
+        const email = document.getElementById('email').value.trim();
+        const password = document.getElementById('password').value;
+        const errEl = document.getElementById('login-error');
+        const errMsgEl = document.getElementById('login-error-msg');
+        const btn = document.getElementById('login-btn');
+        const btnText = document.getElementById('login-btn-text');
+        const spinner = document.getElementById('login-spinner');
 
-    try {
-      const data = await Api.post('/auth/login', { institutionId, email, password });
-      Auth.save(data.token, data.user);
-      try { localStorage.setItem('fs_last_inst', String(institutionId)); } catch { /* storage blocked */ }
-      // Redirect by role - FR-AUTH-03
-      const redirectMap = { AUTHORITY: 'authority/index.html', DRIVER: 'driver/index.html', PASSENGER: 'passenger/index.html', GUARDIAN: 'guardian/index.html' };
-      window.location.href = redirectMap[data.user.role] || 'index.html';
-    } catch (err) {
-      errMsgEl.textContent    = err.message || 'Login failed. Please try again.';
-      errEl.style.display     = 'flex';
-      btn.disabled            = false;
-      btnText.style.display   = 'inline';
-      spinner.style.display   = 'none';
-      document.getElementById('password').value = '';
-    }
-  });
-})();
-</script>
+        // Client validation
+        errEl.style.display = 'none';
+        if (!institutionId) { errMsgEl.textContent = 'Please select an institution.'; errEl.style.display = 'flex'; return; }
+        if (!email) { errMsgEl.textContent = 'Please enter your email or phone number.'; errEl.style.display = 'flex'; return; }
+        if (!password) { errMsgEl.textContent = 'Please enter your password.'; errEl.style.display = 'flex'; return; }
+
+        // Show spinner
+        btn.disabled = true; btnText.style.display = 'none'; spinner.style.display = 'block';
+
+        try {
+          const data = await Api.post('/auth/login', { institutionId, email, password });
+          Auth.save(data.token, data.user);
+          try { localStorage.setItem('fs_last_inst', String(institutionId)); } catch { /* storage blocked */ }
+          // Redirect by role - FR-AUTH-03
+          const redirectMap = { AUTHORITY: 'authority/index.html', DRIVER: 'driver/index.html', PASSENGER: 'passenger/index.html', GUARDIAN: 'guardian/index.html' };
+          window.location.href = redirectMap[data.user.role] || 'index.html';
+        } catch (err) {
+          errMsgEl.textContent = err.message || 'Login failed. Please try again.';
+          errEl.style.display = 'flex';
+          btn.disabled = false;
+          btnText.style.display = 'inline';
+          spinner.style.display = 'none';
+          document.getElementById('password').value = '';
+        }
+      });
+    })();
+  </script>
 </body>
+
 </html>

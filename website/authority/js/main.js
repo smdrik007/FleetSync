@@ -55,7 +55,7 @@ function setCrumbs(path, view) {
   const found = findNav(path);
   const c = $('crumbs');
   c.replaceChildren();
-  if (!found) { c.append(h('strong', {}, view?.title || 'FleetSync')); return; }
+  if (!found) { c.append(h('strong', {}, view?.title || 'Artemis')); return; }
   c.append(h('span', {}, found.group), h('span', { class: 'sep' }, '/'),
     path === found.item.path ? h('strong', {}, found.item.label) : h('a', { href: `#${found.item.path}` }, found.item.label));
   if (path !== found.item.path) c.append(h('span', { class: 'sep' }, '/'), h('strong', {}, 'Details'));

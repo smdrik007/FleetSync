@@ -6,7 +6,7 @@ export default {
 
   async render() {
     const { current, history } = await Api.get('/fleet/subscription');
-    if (!current) return h('div', {}, pageHead({ title: 'Subscription' }), emptyState('No subscription on record', 'Contact FleetSync support to activate a plan.'));
+    if (!current) return h('div', {}, pageHead({ title: 'Subscription' }), emptyState('No subscription on record', 'Contact Artemis support to activate a plan.'));
 
     const start = new Date(current.startDate).getTime();
     const end = current.endDate ? new Date(current.endDate).getTime() : null;
@@ -24,7 +24,7 @@ export default {
         h('div', {}, h('div', { class: 'stat-label' }, 'Time left'), h('div', { class: 'cell-main', style: { color: warn ? 'var(--amber)' : '' } }, left === null ? '—' : left < 0 ? `Expired ${-left} days ago` : `${left} days`))),
       end ? h('div', { class: 'mt-4' }, h('div', { class: 'progress', role: 'progressbar', 'aria-valuenow': pct, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Subscription period elapsed' }, h('i', { style: { width: `${pct}%` } })),
         h('p', { class: 'text-muted mt-2' }, `${pct}% of the current period used`)) : null,
-      warn ? h('div', { class: 'alert alert-warning mt-4' }, h('span', { class: 'alert-icon' }, icon('alert', 'icon-sm')), h('span', {}, 'Your plan ends soon. Contact FleetSync to renew so tracking is not interrupted.')) : null);
+      warn ? h('div', { class: 'alert alert-warning mt-4' }, h('span', { class: 'alert-icon' }, icon('alert', 'icon-sm')), h('span', {}, 'Your plan ends soon. Contact Artemis to renew so tracking is not interrupted.')) : null);
 
     const table = dataTable({
       pageSize: 10, rows: history,
@@ -36,6 +36,6 @@ export default {
       ],
     });
 
-    return h('div', {}, pageHead({ title: 'Subscription', subtitle: 'Your FleetSync plan and billing history.' }), plan, h('h3', { class: 'mb-3' }, 'History'), table);
+    return h('div', {}, pageHead({ title: 'Subscription', subtitle: 'Your Artemis plan and billing history.' }), plan, h('h3', { class: 'mb-3' }, 'History'), table);
   },
 };

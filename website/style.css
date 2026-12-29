@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════════
-   FleetSync, shared design system
+   Artemis, shared design system
    Pages: landing, login, authority console, driver, passenger, guardian
    Themes: dark (default, "night control room") · light via [data-theme="light"] ("bone paper")
    Direction and contrast contract: .tastemaker/style-lock.md
@@ -13,13 +13,13 @@
 
   --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
 
-  --bg:       #070d14;
-  --surface:  #0d1a21;
-  --surface2: #112425;
-  --surface3: #163033;
-  --border:   #1b2f35;
-  --border2:  #284249;
-  --field-bd: #55777e;   /* input edges: 3:1 against surface2 */
+  --bg:       #060a18;
+  --surface:  #0c1428;
+  --surface2: #111c36;
+  --surface3: #182646;
+  --border:   #1a2646;
+  --border2:  #2a3a63;
+  --field-bd: #5b6f9c;   /* input edges: 3:1 against surface2 */
 
   --accent:   #2ee6c5;   /* signal: live things, links, primary fill */
   --accent-h: #6ff0d8;
@@ -35,18 +35,18 @@
   --red:      #ff8a80;  --red-bg:   rgba(255,138,128,.12); --red-bd:   rgba(255,138,128,.3);
   --purple:   #b4a2ff;  --purple-bg:rgba(180,162,255,.12); --purple-bd:rgba(180,162,255,.3);
   --cyan:     #5fd4f4;
-  --slate:    #7d9594;
+  --slate:    #8393b8;
 
-  --text:     #e8efee;
-  --text-2:   #a9b9b8;
-  --muted:    #7d9594;
+  --text:     #eaf0ff;
+  --text-2:   #b0bddb;
+  --muted:    #8393b8;
 
   --radius:    10px;
   --radius-lg: 16px;
   --shadow:    0 18px 50px rgba(0,0,0,.6);
   --shadow-sm: 0 1px 0 rgba(255,255,255,.025) inset;
   --ring:      0 0 0 3px rgba(46,230,197,.25);
-  --scrim:     rgba(3,6,10,.66);
+  --scrim:     rgba(2,4,12,.7);
 
   --tx: color .16s, background-color .16s, border-color .16s, box-shadow .16s, transform .16s, opacity .16s, filter .16s;
   --sidebar-w: 248px;
@@ -302,9 +302,8 @@ table.data-table tbody tr:last-child td { border-bottom:none; }
   transition: width .2s ease, transform .25s ease; z-index:60;
 }
 .sidebar-head { display:flex; align-items:center; gap:10px; padding:16px 18px; height: var(--topbar-h); border-bottom:1px solid var(--border); }
-.logo-mark { width:32px; height:32px; border-radius:9px; background: var(--accent); color: var(--on-accent); font-weight:800; font-size:.8rem; display:flex; align-items:center; justify-content:center; flex-shrink:0; letter-spacing:-.5px; }
-.sidebar-brand { font-size:1.08rem; font-weight:800; letter-spacing:-.3px; white-space:nowrap; }
-.sidebar-brand span { color: var(--accent); }
+.logo-mark { width:32px; height:32px; border-radius:9px; background: #0a1226 url(artemis-mark.png) center / 92% no-repeat; box-shadow: inset 0 0 0 1px rgba(160,200,255,.18); font-size:0; display:flex; align-items:center; justify-content:center; flex-shrink:0; letter-spacing:-.5px; }
+.sidebar-brand { font-size:.98rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; white-space:nowrap; }
 .inst-chip { margin:14px 14px 4px; padding:9px 12px; background: var(--surface2); border:1px solid var(--border); border-radius:10px; font-size:.78rem; display:flex; align-items:center; gap:8px; }
 .inst-chip strong { display:block; font-size:.8rem; line-height:1.2; }
 .inst-chip small { color: var(--muted); font-size:.68rem; }
@@ -628,3 +627,14 @@ body.m-app { max-width: 520px; margin: 0 auto; min-height: 100dvh; background: v
   .menu-btn, .top-btn { width:44px; height:44px; }
   .app-shell.collapsed .nav-group-label .icon { display:block; }
 }
+
+
+/* ═══════════════════════════════════════════════════════════════════
+   Starry sky (dark theme only): a fixed field of stars behind every page; a second, sparser layer twinkles
+   ═══════════════════════════════════════════════════════════════════ */
+body::before, body::after { content:''; position:fixed; top:0; left:0; width:1px; height:1px; z-index:-1; pointer-events:none; }
+body::before { box-shadow: 32.4vw 15.1vh 0 0 rgba(255,255,255,.3),4.8vw 82.1vh 0 0 rgba(255,255,255,.55),36.6vw 5.8vh 0 0 rgba(255,255,255,.3),21.5vw 8.6vh 0 0 rgba(200,220,255,.45),7.0vw 9.1vh 0 0 rgba(200,220,255,.45),5.9vw 56.5vh 0 0 rgba(255,255,255,.55),63.1vw 58.3vh 0 0 rgba(255,255,255,.55),57.7vw 39.7vh 0 0 rgba(255,255,255,.55),4.7vw 85.8vh 0 0 rgba(200,220,255,.45),41.9vw 54.1vh 0 0 rgba(255,255,255,.3),30.8vw 81.6vh 0 0 rgba(255,255,255,.55),10.3vw 57.1vh 0 0 rgba(255,255,255,.55),37.2vw 54.8vh 0 0 rgba(255,255,255,.55),56.4vw 61.9vh 0 0 rgba(200,220,255,.45),68.0vw 42.8vh 0 0 rgba(200,220,255,.45),46.6vw 92.3vh 0 0 rgba(200,220,255,.45),30.0vw 79.4vh 0 0 rgba(255,255,255,.3),78.0vw 8.2vh 0 0 rgba(200,220,255,.45),52.5vw 87.5vh 0 0 rgba(255,255,255,.3),44.9vw 60.9vh 0 0 rgba(255,255,255,.55),11.8vw 41.8vh 0 0 rgba(200,220,255,.45),15.2vw 48.9vh 0 0 rgba(255,255,255,.55),96.2vw 7.8vh 0 0 rgba(255,255,255,.3),57.3vw 87.5vh 0 0 rgba(200,220,255,.45),34.0vw 35.0vh 0 0 rgba(200,220,255,.45),58.0vw 45.6vh 0 0 rgba(255,255,255,.55),94.5vw 47.4vh 0 0 rgba(255,255,255,.3),6.5vw 73.1vh 0 0 rgba(200,220,255,.45),64.7vw 99.3vh 0 0 rgba(200,220,255,.45),28.5vw 38.6vh 0 0 rgba(255,255,255,.3),34.7vw 94.1vh 0 0 rgba(200,220,255,.45),16.8vw 11.7vh 0 0 rgba(255,255,255,.55),21.8vw 28.7vh 0 0 rgba(255,255,255,.3),24.8vw 39.1vh 0 0 rgba(200,220,255,.45),8.1vw 44.9vh 0 0 rgba(255,255,255,.3),27.8vw 13.7vh 0 0 rgba(200,220,255,.45),86.4vw 27.8vh 0 0 rgba(200,220,255,.45),98.6vw 68.3vh 0 0 rgba(200,220,255,.45),95.8vw 15.1vh 0 0 rgba(255,255,255,.55),15.1vw 65.9vh 0 0 rgba(255,255,255,.55),48.5vw 58.9vh 0 0 rgba(200,220,255,.45),28.2vw 14.6vh 0 0 rgba(255,255,255,.3),36.9vw 56.6vh 0 0 rgba(255,255,255,.55),69.0vw 51.5vh 0 0 rgba(255,255,255,.3),65.5vw 74.0vh 0 0 rgba(200,220,255,.45),90.0vw 78.0vh 0 0 rgba(255,255,255,.3),79.8vw 39.2vh 0 0 rgba(200,220,255,.45),39.4vw 48.2vh 0 0 rgba(200,220,255,.45),6.2vw 6.7vh 0 0 rgba(255,255,255,.55),44.1vw 11.0vh 0 0 rgba(255,255,255,.3),5.3vw 0.0vh 0 0 rgba(255,255,255,.55),53.7vw 94.9vh 0 0 rgba(255,255,255,.3),2.6vw 87.4vh 0 0 rgba(255,255,255,.3),37.6vw 63.4vh 0 0 rgba(200,220,255,.45),60.2vw 47.4vh 0 0 rgba(255,255,255,.55),84.9vw 99.3vh 0 0 rgba(200,220,255,.45),48.0vw 31.2vh 0 0 rgba(255,255,255,.55),10.2vw 34.3vh 0 0 rgba(200,220,255,.45),47.9vw 69.2vh 0 0 rgba(255,255,255,.3),2.3vw 95.1vh 0 0 rgba(255,255,255,.3),36.2vw 69.0vh 0 0 rgba(255,255,255,.55),75.8vw 29.8vh 0 0 rgba(255,255,255,.3),86.3vw 69.6vh 0 0 rgba(200,220,255,.45),51.8vw 90.8vh 0 0 rgba(200,220,255,.45),77.2vw 53.3vh 0 0 rgba(255,255,255,.3),33.0vw 22.3vh 0 0 rgba(255,255,255,.55),80.6vw 81.8vh 0 0 rgba(255,255,255,.3),80.3vw 20.0vh 0 0 rgba(200,220,255,.45),35.6vw 2.9vh 0 0 rgba(255,255,255,.55),79.0vw 47.2vh 0 0 rgba(255,255,255,.55),69.3vw 95.7vh 0 0 rgba(200,220,255,.45),80.9vw 72.3vh 0 0 rgba(200,220,255,.45),95.5vw 36.5vh 0 0 rgba(255,255,255,.55),10.2vw 47.0vh 0 0 rgba(200,220,255,.45),20.4vw 62.4vh 0 0 rgba(255,255,255,.3),84.0vw 47.9vh 0 0 rgba(255,255,255,.3),34.4vw 64.3vh 0 0 rgba(255,255,255,.3),12.0vw 38.9vh 0 0 rgba(255,255,255,.3),75.0vw 47.8vh 0 0 rgba(255,255,255,.55),43.4vw 63.6vh 0 0 rgba(255,255,255,.55),80.1vw 97.2vh 0 0 rgba(200,220,255,.45),46.3vw 74.3vh 0 0 rgba(255,255,255,.55),72.5vw 17.0vh 0 0 rgba(255,255,255,.55),2.8vw 59.1vh 0 0 rgba(200,220,255,.45),80.7vw 14.6vh 0 0 rgba(255,255,255,.3),98.0vw 65.7vh 0 0 rgba(200,220,255,.45),15.6vw 54.8vh 0 0 rgba(255,255,255,.55),1.4vw 97.1vh 0 0 rgba(255,255,255,.3),10.3vw 74.9vh 0 0 rgba(255,255,255,.55),43.4vw 87.2vh 0 0 rgba(255,255,255,.55),2.8vw 21.3vh 0 0 rgba(255,255,255,.3),24.1vw 58.6vh 0 0 rgba(200,220,255,.45),54.4vw 83.4vh 0 0 rgba(255,255,255,.55),91.0vw 35.4vh 0 0 rgba(200,220,255,.45),66.2vw 81.5vh 0 0 rgba(255,255,255,.3),42.1vw 91.8vh 0 0 rgba(255,255,255,.3),13.1vw 15.2vh 0 0 rgba(255,255,255,.3),1.9vw 44.0vh 0 0 rgba(255,255,255,.55),60.9vw 77.6vh 0 0 rgba(255,255,255,.55),17.2vw 47.3vh 0 0 rgba(255,255,255,.3),12.0vw 6.2vh 0 0 rgba(255,255,255,.3),51.8vw 55.5vh 0 0 rgba(255,255,255,.55),88.3vw 5.7vh 0 0 rgba(255,255,255,.55),27.7vw 77.2vh 0 0 rgba(255,255,255,.3),45.2vw 2.8vh 0 0 rgba(255,255,255,.55),44.3vw 61.3vh 0 0 rgba(255,255,255,.3),60.6vw 19.9vh 0 0 rgba(200,220,255,.45),45.2vw 53.3vh 0 0 rgba(200,220,255,.45),50.8vw 24.8vh 0 0 rgba(255,255,255,.3),87.7vw 94.2vh 0 0 rgba(200,220,255,.45),92.3vw 89.3vh 0 0 rgba(255,255,255,.55),84.0vw 13.7vh 0 0 rgba(255,255,255,.55),39.2vw 31.6vh 0 0 rgba(255,255,255,.3),24.1vw 7.3vh 0 0 rgba(255,255,255,.3),30.3vw 12.2vh 0 0 rgba(255,255,255,.55),94.0vw 64.3vh 0 0 rgba(200,220,255,.45),14.3vw 88.3vh 0 0 rgba(200,220,255,.45),22.0vw 95.3vh 0 0 rgba(200,220,255,.45),88.5vw 16.3vh 0 0 rgba(255,255,255,.3),83.2vw 16.1vh 0 0 rgba(200,220,255,.45),99.4vw 40.4vh 0 0 rgba(200,220,255,.45),19.6vw 31.9vh 0 0 rgba(255,255,255,.3),36.6vw 33.8vh 0 0 rgba(200,220,255,.45),44.0vw 1.8vh 0 0 rgba(200,220,255,.45),51.7vw 29.5vh 0 0 rgba(255,255,255,.55),11.3vw 91.9vh 0 0 rgba(255,255,255,.55),97.2vw 10.5vh 0 0 rgba(200,220,255,.45),27.2vw 90.6vh 0 0 rgba(255,255,255,.55),27.0vw 13.0vh 0 0 rgba(200,220,255,.45),85.0vw 67.6vh 0 0 rgba(200,220,255,.45),40.6vw 53.7vh 0 0 rgba(255,255,255,.3),57.1vw 70.0vh 0 0 rgba(255,255,255,.55),27.9vw 80.0vh 0 0 rgba(255,255,255,.55),42.5vw 7.2vh 0 0 rgba(255,255,255,.55),63.4vw 80.2vh 0 0 rgba(255,255,255,.55),60.8vw 22.2vh 0 0 rgba(200,220,255,.45),86.3vw 45.4vh 0 0 rgba(200,220,255,.45),99.4vw 41.8vh 0 0 rgba(200,220,255,.45),62.2vw 4.3vh 0 0 rgba(255,255,255,.3),23.8vw 10.9vh 0 0 rgba(255,255,255,.55); }
+body::after { width:2px; height:2px; border-radius:50%; box-shadow: 26.2vw 18.1vh 0 0 rgba(190,215,255,.9),62.9vw 53.1vh 0 0 rgba(255,255,255,.95),29.0vw 50.0vh 0 0 rgba(255,255,255,.95),27.1vw 80.4vh 0 0 rgba(190,215,255,.9),3.7vw 1.8vh 0 0 rgba(255,255,255,.95),51.4vw 24.6vh 0 0 rgba(190,215,255,.9),10.6vw 81.9vh 0 0 rgba(190,215,255,.9),65.7vw 54.6vh 0 0 rgba(190,215,255,.9),97.0vw 30.8vh 0 0 rgba(255,255,255,.95),98.2vw 34.3vh 0 0 rgba(255,255,255,.95),40.5vw 34.8vh 0 0 rgba(255,255,255,.95),83.7vw 1.4vh 0 0 rgba(190,215,255,.9),43.1vw 5.5vh 0 0 rgba(190,215,255,.9),87.1vw 67.1vh 0 0 rgba(190,215,255,.9),59.9vw 69.3vh 0 0 rgba(255,255,255,.95),45.9vw 15.8vh 0 0 rgba(190,215,255,.9),0.4vw 36.4vh 0 0 rgba(190,215,255,.9),97.3vw 54.7vh 0 0 rgba(255,255,255,.95),3.4vw 88.2vh 0 0 rgba(255,255,255,.95),35.7vw 0.1vh 0 0 rgba(190,215,255,.9),8.4vw 27.9vh 0 0 rgba(255,255,255,.95),24.8vw 77.6vh 0 0 rgba(255,255,255,.95),26.4vw 9.0vh 0 0 rgba(190,215,255,.9),58.7vw 39.4vh 0 0 rgba(190,215,255,.9),30.4vw 23.3vh 0 0 rgba(255,255,255,.95),65.8vw 71.6vh 0 0 rgba(190,215,255,.9); animation: twinkle 5s ease-in-out infinite alternate; }
+@keyframes twinkle { from { opacity:.25; } to { opacity:1; } }
+:root[data-theme="light"] body::before, :root[data-theme="light"] body::after { display:none; }
+@media (prefers-reduced-motion: reduce) { body::after { animation:none; } }

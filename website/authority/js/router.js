@@ -92,7 +92,7 @@ async function resolve() {
     if (mine !== token) { view.destroy?.(mine); return; }   // a newer navigation won: clean up only this render
     current = { route, view, path, id: mine };
     if (node) outlet.replaceChildren(node);
-    document.title = `${view.title} · FleetSync`;
+    document.title = `${view.title} · Artemis`;
     outlet.focus({ preventScroll: true });
     // Views that need to be in the DOM first (charts, maps) do that work here.
     Promise.resolve(view.mounted?.(ctx)).catch((e) => console.error('[router] mounted failed', e));

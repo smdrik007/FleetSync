@@ -1,4 +1,4 @@
-/* FleetSync landing: one rAF scroll loop writes --p per [data-sc] section (kinetic copy + the route/vehicle scrub); the rest is small UI wiring. */
+/* Artemis landing: one rAF scroll loop writes --p per [data-sc] section (kinetic copy + the route/vehicle scrub); the rest is small UI wiring. */
 (() => {
   const root = document.documentElement;
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

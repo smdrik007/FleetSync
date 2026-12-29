@@ -75,7 +75,7 @@ export default {
       h('div', { class: 'form-group' }, h('label', { class: 'form-label', for: 'inst-address-input' }, 'Address'), address),
       err, h('div', { class: 'mt-4' }, save));
 
-    return h('div', {}, pageHead({ title: 'Institution', subtitle: 'Your organisation on FleetSync.' }),
+    return h('div', {}, pageHead({ title: 'Institution', subtitle: 'Your organisation on Artemis.' }),
       h('div', { class: 'grid-2' },
         h('div', { class: 'card' }, h('div', { class: 'card-head' }, h('h3', {}, 'Details')), form),
         h('div', { class: 'card' }, h('div', { class: 'card-head' }, h('h3', {}, 'Identifiers')),

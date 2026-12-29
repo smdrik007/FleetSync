@@ -1,5 +1,5 @@
 /**
- * FleetSync — Shared JS runtime (classic script; exposes globals)
+ * Artemis — Shared JS runtime (classic script; exposes globals)
  * Auth · Api · WsManager · Theme · Toast · route/format helpers
  */
 
